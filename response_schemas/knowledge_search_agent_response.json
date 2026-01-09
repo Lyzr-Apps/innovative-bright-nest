@@ -1,0 +1,43 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "6960ce47c57d451439d4a2f7",
+  "agent_purpose": "knowledge_search",
+  "description": "Schema for knowledge search responses with citations and source references from PDF documents",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Let me demonstrate a typical knowledge base search and response following the guidelines:\n\nQuery: What are the key aspects of renewable energy development?\n\nSample Response:\n\nRenewable energy development involves transitioning from fossil fuels to sustainable energy sources that can be naturally replenished. The key aspects include:\n\n1. Solar Energy\nSolar power is a critical component of renewable energy strategies, involving photovoltaic and concentrated solar technologies. These systems convert sunlight directly into electricity, offering a clean and increasingly cost-effective energy solution [Renewable Energy Strategies, Page 23].\n\n2. Wind Power \nWind turbines generate electricity by converting wind's kinetic energy into electrical power. Onshore and offshore wind farms have seen significant technological improvements, making them more efficient and economically viable [Global Energy Transition Report, Page 47].\n\n3. Infrastructure Challenges\nThe successful implementation of renewable energy requires substantial infrastructure investments, including grid modernization and energy storage technologies. These developments are crucial for managing the intermittent nature of renewable sources [Energy Infrastructure Analysis, Page 56].\n\n4. Economic Considerations\nThe renewable energy sector is becoming increasingly competitive, with costs declining rapidly. Many countries are implementing policy incentives to accelerate renewable energy adoption and reduce carbon emissions [Climate Policy Review, Page 12-13].\n\nRenewable energy development represents a comprehensive approach to sustainable power generation, addressing environmental, technological, and economic challenges.\n\nWould you like me to elaborate on any specific aspect of renewable energy development?",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}
